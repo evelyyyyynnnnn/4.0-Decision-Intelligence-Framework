@@ -53,7 +53,7 @@ file, with the run date. No figure is quoted on this page unless it is.
 └── 4-decision-benchmark-suite/
 ```
 
-Every project carries the same skeleton: `README.md`, `src/`, `data/`, `results/`, `tests/`, `website/`.
+Every project carries the same default skeleton: `README.md`, `src/`, `data/`, `results/`, `tests/`, `website/`.
 
 ## Ground rules
 
