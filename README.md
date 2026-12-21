@@ -1,6 +1,6 @@
 # 4.0 — Decision Intelligence Framework
 
-[![tests](https://github.com/evelyyyyynnnnn/4.0-Decision-Intelligence-Framework/actions/workflows/tests.yml/badge.svg)](https://github.com/evelyyyyynnnnn/4.0-Decision-Intelligence-Framework/actions/workflows/tests.yml)
+[![tests](https://github.com/linsumaxwl/4.0-Decision-Intelligence-Framework/actions/workflows/tests.yml/badge.svg)](https://github.com/linsumaxwl/4.0-Decision-Intelligence-Framework/actions/workflows/tests.yml)
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24094771.svg)](https://doi.org/10.5281/zenodo.24094771)
 
 Making AI-assisted decisions auditable: log every decision so it can be replayed
